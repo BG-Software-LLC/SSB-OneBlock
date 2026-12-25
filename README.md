@@ -9,7 +9,7 @@ Run `gradlew build` in console to build the project.<br>
 
 ## Installation
 
-1. Download the module on our [Jenkins page](https://hub.bg-software.com/job/SuperiorSkyblock%20Addons/job/OneBlock/)!
+1. Download the module on our [Jenkins page](https://hub.bg-software.com/job/SuperiorSkyblock2%20-%20OneBlock%20Module%20-%20Dev%20Builds/)!
 2. Drag the jar to the modules folder of SuperiorSkyblock.
 3. Start the server.
 
